@@ -1,0 +1,132 @@
+{
+  "basics": {
+    "name": "Prathmesh Zore",
+    "title": "Full Stack Developer",
+    "summary": "7+ years of experience in building scalable web applications using ASP.NET, C#, React-Redux, and SQL Server. Strong debugging, problem-solving, and R&D skills.",
+    "location": "Borivali, Mumbai, India",
+    "email": "prathmesh@example.com",
+    "phone": "+91-9876543210",
+    "profileImage": "assets/images/profile.jpg",
+    "socialLinks": [
+      { "platform": "LinkedIn", "url": "https://linkedin.com/in/prathmesh" },
+      { "platform": "GitHub", "url": "https://github.com/prathmesh" },
+      { "platform": "Twitter", "url": "https://twitter.com/prathmesh" }
+    ]
+  },
+
+  "skills": {
+    "frontend": ["HTML", "CSS", "JavaScript", "jQuery", "React", "Redux"],
+    "backend": ["ASP.NET", "C#", "ADO.NET", "Web API", ".NET Core"],
+    "database": ["SQL Server"],
+    "tools": ["Git", "BitBucket", "SourceTree", "Tortoise-SVN", "Excel"],
+    "softSkills": ["Debugging", "Googling", "R&D", "Problem Solving"]
+  },
+
+  "experience": [
+    {
+      "company": "Edelweiss Financial Services",
+      "position": "Senior Software Developer",
+      "startDate": "2020-01",
+      "endDate": "Present",
+      "location": "Santacruz, Mumbai",
+      "responsibilities": [
+        "Developed and maintained .NET-based backend services and RESTful APIs.",
+        "Led UI revamp using React and Redux.",
+        "Integrated third-party tools and APIs for automation and reporting.",
+        "Improved query performance in SQL Server with advanced indexing and procedures."
+      ]
+    },
+    {
+      "company": "Previous Company Name",
+      "position": "Software Developer",
+      "startDate": "2017-05",
+      "endDate": "2019-12",
+      "location": "Mumbai",
+      "responsibilities": [
+        "Built web apps using ASP.NET MVC, ADO.NET, and jQuery.",
+        "Participated in SDLC from requirement gathering to deployment.",
+        "Worked with SVN and BitBucket for version control."
+      ]
+    }
+  ],
+
+  "projects": [
+    {
+      "title": "Invoice Management System",
+      "description": "Web app for creating, tracking, and exporting invoices with tax calculation.",
+      "techStack": ["ASP.NET", "SQL Server", "jQuery"],
+      "github": "https://github.com/prathmesh/invoice-system",
+      "liveDemo": "https://invoicesystem.demo.com",
+      "image": "assets/images/projects/invoice.jpg"
+    },
+    {
+      "title": "Employee Directory SPA",
+      "description": "Single Page Application using React-Redux and Web API to manage employee details.",
+      "techStack": ["React", "Redux", "Web API", "Bootstrap"],
+      "github": "https://github.com/prathmesh/employee-directory",
+      "liveDemo": "",
+      "image": "assets/images/projects/employee.jpg"
+    }
+  ],
+
+  "education": [
+    {
+      "degree": "MSc in Information Technology",
+      "institution": "Mumbai University",
+      "year": "2025",
+      "grade": "First Class"
+    },
+    {
+      "degree": "BSc in Computer Science",
+      "institution": "XYZ College",
+      "year": "2017",
+      "grade": "First Class"
+    }
+  ],
+
+  "certifications": [
+    {
+      "title": "Microsoft Certified: Azure Developer Associate",
+      "issuer": "Microsoft",
+      "year": "2022"
+    },
+    {
+      "title": "React Front-End Development",
+      "issuer": "Coursera",
+      "year": "2023"
+    }
+  ],
+
+  "testimonials": [
+    {
+      "name": "Rahul Mehta",
+      "designation": "Project Manager, Edelweiss",
+      "feedback": "Prathmesh is a reliable developer with a sharp eye for debugging and optimizing performance. He’s a go-to person for complex technical issues."
+    },
+    {
+      "name": "Sonal Kulkarni",
+      "designation": "Tech Lead, Previous Company",
+      "feedback": "His dedication to learning and deep R&D skills helped the team adopt modern practices faster."
+    }
+  ],
+
+  "blog": [
+    {
+      "title": "How I Debug Complex .NET Web APIs",
+      "summary": "Tips and techniques for diagnosing API issues in ASP.NET Core",
+      "url": "https://dev.to/prathmesh/debugging-dotnet-webapi"
+    },
+    {
+      "title": "Googling Like a Pro: Tricks Every Developer Should Know",
+      "summary": "Improving your developer productivity with better search strategies",
+      "url": "https://medium.com/@prathmesh/googling-like-a-pro"
+    }
+  ],
+
+  "contact": {
+    "email": "prathmesh@example.com",
+    "phone": "+91-9876543210",
+    "linkedin": "https://linkedin.com/in/prathmesh",
+    "github": "https://github.com/prathmesh"
+  }
+}
